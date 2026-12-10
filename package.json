@@ -30,11 +30,6 @@
     "generate": "plop",
     "lint": "eslint"
   },
-  "jest": {
-    "testPathIgnorePatterns": [
-      "<rootDir>/archive/"
-    ]
-  },
   "allowScripts": {
     "unrs-resolver@1.12.2": true,
     "@parcel/watcher@2.6.0": true
