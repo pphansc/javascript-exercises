@@ -1,4 +1,12 @@
-const repeatString = function() {
+const repeatString = function(string, amount) {
+    if (amount < 0){
+        return "ERROR"
+    }
+    result = ""
+    for (let i=0;i<amount;i++) {
+        result += string
+    }
+    return result
 
 };
 
